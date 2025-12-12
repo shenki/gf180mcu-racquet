@@ -260,16 +260,16 @@ MACROS:
         orientation: W
 
       u_chip_core.gen_proc_wrapper[3].u_proc_wrapper.u_sram:
-        location: ["expr::1086.85", "expr::480 + 0.5*932"]
+        location: ["expr::1025", "expr::480 + 0.5*932"]
         orientation: E
       u_chip_core.gen_proc_wrapper[8].u_proc_wrapper.u_sram:
-        location: ["expr::1086.85", "expr::480 + 1.5*932"]
+        location: ["expr::1025", "expr::480 + 1.5*932"]
         orientation: E
       u_chip_core.gen_proc_wrapper[13].u_proc_wrapper.u_sram:
-        location: ["expr::1086.85", "expr::480 + 2.5*932"]
+        location: ["expr::1025", "expr::480 + 2.5*932"]
         orientation: E
       u_chip_core.gen_proc_wrapper[18].u_proc_wrapper.u_sram:
-        location: ["expr::1086.85", "expr::480 + 3.5*932"]
+        location: ["expr::1025", "expr::480 + 3.5*932"]
         orientation: E
 
       u_chip_core.gen_proc_wrapper[1].u_proc_wrapper.u_sram:
@@ -289,16 +289,16 @@ MACROS:
         orientation: W
 
       u_chip_core.gen_proc_wrapper[4].u_proc_wrapper.u_sram:
-        location: ["expr::2360.55", "expr::480 + 0.5*932"]
+        location: ["expr::2420", "expr::480 + 0.5*932"]
         orientation: E
       u_chip_core.gen_proc_wrapper[9].u_proc_wrapper.u_sram:
-        location: ["expr::2360.55", "expr::480 + 1.5*932"]
+        location: ["expr::2420", "expr::480 + 1.5*932"]
         orientation: E
       u_chip_core.gen_proc_wrapper[14].u_proc_wrapper.u_sram:
-        location: ["expr::2360.55", "expr::480 + 2.5*932"]
+        location: ["expr::2420", "expr::480 + 2.5*932"]
         orientation: E
       u_chip_core.gen_proc_wrapper[19].u_proc_wrapper.u_sram:
-        location: ["expr::2360.55", "expr::480 + 3.5*932"]
+        location: ["expr::2420", "expr::480 + 3.5*932"]
         orientation: E
         
       u_chip_core.gen_proc_wrapper[2].u_proc_wrapper.u_sram:
